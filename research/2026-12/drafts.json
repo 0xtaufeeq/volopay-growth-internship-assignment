@@ -1,0 +1,77 @@
+{
+  "note": "Drafts only. Nothing here has been sent. No email address or phone number is stored: find the address in the CRM or on the person's public profile.",
+  "firstTouches": [
+    {
+      "company": "Curefoods",
+      "channel": "email",
+      "to": "G S Bhaskar",
+      "subject": "Outlet spend as the new Krispy Kreme stores open",
+      "body": "Hi Bhaskar, I read about the Rs 125 crore from BlackSoil and the plan to open Krispy Kreme stores in airports and multiplexes. Those sites run differently from a cloud kitchen, so I wondered whether local purchase approvals and receipt collection work the same way there. We’re working on a short outlet-spend readiness check at Volopay that estimates the reconciliation hours new outlets add, using your own numbers. Would it be useful if I sent it over?",
+      "origin": "drafted in this research run",
+      "note": "New draft, written for review. Confirm the outlet count first, because the group may be larger than the size band."
+    },
+    {
+      "company": "Boba Bhai",
+      "channel": "email",
+      "to": "Kishore SM",
+      "subject": "Spend controls across the next Boba Bhai outlets",
+      "body": "Hi Kishore, I saw Titan Capital’s announcement about Boba Bhai’s Series B and expansion into new brands. As stores multiply, does finance find it harder to standardize local purchase approvals and receipt collection across brands? We’re working on a short outlet-spend readiness check at Volopay. Happy to share it if this is a workflow you’re revisiting.",
+      "origin": "outreach document",
+      "note": ""
+    },
+    {
+      "company": "Foodsta Kitchens",
+      "channel": "linkedin",
+      "to": "Dilip Krishnan",
+      "subject": "",
+      "body": "Hi Dilip, I read your interview about Nasi and Mee’s 50-outlet ambition. With planned capex of ₹50 crore, I was curious how you intend to keep approval and receipt workflows consistent across new locations. I’d love to share a short outlet finance readiness check with your finance team, if useful.",
+      "origin": "outreach document",
+      "note": "Goes to the CEO as a sponsor. The finance owner is not yet identified."
+    },
+    {
+      "company": "Nandhana Foods",
+      "channel": "email",
+      "to": "R Ravichandar",
+      "subject": "A finance checklist for Nandhana’s next outlets",
+      "body": "Hi Dr. Ravichandar, I read about Nandhana’s investment from L Catterton and plans to grow beyond existing markets. When opening new locations, do local purchase approvals and vendor payments get standardized centrally, or vary by outlet? We have a brief checklist for assessing that workflow. Would you be open to pointing me to the person leading finance operations?",
+      "origin": "outreach document",
+      "note": "The title “Dr.” does not appear in the sources read for this run. Check it before use."
+    },
+    {
+      "company": "Popo Global",
+      "channel": "linkedin",
+      "to": "Abhijit Gupta",
+      "subject": "",
+      "body": "Hi Abhijit, saw Popo’s first external funding round and plans to grow Pizza Bakery, Paris Panini and Smash Guys. Curious how you’re thinking about keeping outlet-level spend controls consistent across the three brands as you expand. I have a short finance readiness check for multi-brand operators. Would it be useful to share with whoever owns finance at Popo?",
+      "origin": "outreach document",
+      "note": "Goes to a co-founder as a referral path. The trigger leaves the 120-day window on 9 January 2027."
+    },
+    {
+      "company": "Third Wave Coffee",
+      "channel": "email",
+      "to": "Rajat Luthra",
+      "subject": "A small question on finance at 320 cafés",
+      "body": "Hi Rajat, I read about Third Wave’s funding and goal of reaching 320 cafés by FY27-end. As your footprint grows, is your team revisiting how café managers handle urgent purchases and how finance reconciles them? Volopay is working on a short readiness check for operators scaling across cities. Could I share it with the finance lead responsible for this workflow?",
+      "origin": "outreach document",
+      "note": "The trigger leaves the 120-day window on 22 December 2026."
+    }
+  ],
+  "followUps": [
+    {
+      "title": "Day 5 follow-up",
+      "context": "For Boba Bhai, if there is no reply after five days. One follow-up only.",
+      "channel": "email",
+      "to": "Kishore SM",
+      "body": "Hi Kishore, following up once. The check is designed to estimate the finance workload from outlet purchases using your own inputs, with no transaction data needed. If this is already sorted at Boba Bhai, no worries. Otherwise, happy to send it over.",
+      "origin": "outreach document"
+    },
+    {
+      "title": "Reply to “We already use bank cards and Tally. We are fine.”",
+      "context": "For any of them who answers with this objection.",
+      "channel": "reply",
+      "to": "",
+      "body": "That makes sense. I wouldn’t suggest replacing either just for the sake of it. Tally is your accounting system; the question is whether the workflow before a transaction gets recorded is already working well. For example, are store-level limits, purchase approvals and receipts easy to manage across outlets today? Volopay also has a Tally integration. If those controls are already in place, there may be no reason to change. If there is one recurring manual step, we could look at just that.",
+      "origin": "outreach document"
+    }
+  ]
+}
